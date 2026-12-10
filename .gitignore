@@ -1,0 +1,71 @@
+
+# Unity generated directories
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# Visual Studio and IDE files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.unityproj
+*.opendb
+*.VC.db
+
+# Compiled files and executables
+*.exe
+*.dll
+*.pdb
+*.mdb
+*.apk
+*.aab
+*.unitypackage
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archives and backup files
+*.zip
+*.rar
+*.7z
+*.bak
+*.tmp
+
+# Credentials and sensitive configuration
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*PhotonServerSettings.asset
+*PhotonServerSettings.asset.meta
+secrets.json
+credentials.json
+
+# Unity crash reports
+sysinfo.txt
+crashlytics-build.properties
+
+# Debugging and temporary files
+*.log
+*.cache
+
+# Private project recovery workspace
+Analysis/
+OriginalProjects/
+Private/
